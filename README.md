@@ -48,6 +48,7 @@ The design therefore follows:
 
 **Inputs → Arithmetic/Logic Blocks → Multiplexer Selection → 4-bit Result**
 
+---
 
 ## 2. Supported Operations
 
